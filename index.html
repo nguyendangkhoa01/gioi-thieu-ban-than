@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 
 <title>Giới thiệu bản thân</title>
 
@@ -24,7 +25,6 @@ body {
     margin: auto;
 }
 
-/* THÔNG TIN CÁ NHÂN */
 .header {
     display: flex;
     justify-content: space-around;
@@ -54,7 +54,6 @@ body {
     padding-left: 20px;
 }
 
-/* CÁC NÚT */
 .buttons {
     text-align: center;
     margin-top: 12px;
@@ -82,7 +81,6 @@ body {
     background: #f4c51d;
 }
 
-/* GIỚI THIỆU */
 h3 {
     margin-bottom: 10px;
 }
@@ -93,7 +91,6 @@ h3 {
     min-height: 100px;
 }
 
-/* HÌNH ẢNH VÀ BÀI HÁT */
 .media {
     display: flex;
     align-items: flex-start;
@@ -117,16 +114,13 @@ h3 {
     width: 40%;
 }
 
-.music audio {
+.music iframe {
     width: 100%;
-    margin-top: 10px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
 }
 
-.music p {
-    margin-top: 10px;
-}
-
-/* FACEBOOK */
 .facebook {
     margin-top: 25px;
 }
@@ -139,9 +133,7 @@ h3 {
     color: #0645ad;
 }
 
-/* GIAO DIỆN ĐIỆN THOẠI */
 @media (max-width: 650px) {
-
     body {
         margin: 10px;
     }
@@ -201,7 +193,7 @@ h3 {
 
                 <a href="#gioithieu" class="btn-blue">
                     Giới thiệu
-                    </a>
+                </a>
 
                 <a href="#hinhanh" class="btn-red">
                     Hình ảnh
@@ -212,9 +204,7 @@ h3 {
                 </a>
 
             </div>
-
         </div>
-
     </div>
 
     <!-- GIỚI THIỆU BẢN THÂN -->
@@ -222,17 +212,20 @@ h3 {
 
     <div class="intro">
         <p>
-            Chào mọi người, sau đây mình xin giới thiệu về bản thân mình. Mình tên là Nguyễn Đăng Khoa. Mình sinh ra là lớn lên tại Đồng Tháp. Hiện tại mình đang theo
-            học tại Trường THPT Trần Quốc Toản. Mình là học sinh lớp 12a2. Sở thích của mình là nghe nhạc và chơi game. Ở trường mình học giỏi nhất
-            là môn Tin học và môn thể thao mình giỏi nhất là môn cầu lông. Ước mơ của mình trong tương lai là trở thành kỹ sư khoa học máy tính. Mình sẽ cố gắng học thật giỏi
-            để thực hiện ước mơ của mình
+            Chào mọi người, sau đây mình xin giới thiệu về bản thân mình.
+            Mình tên là Nguyễn Đăng Khoa. Mình sinh ra là lớn lên tại Đồng Tháp.
+            Hiện tại mình đang theo học tại Trường THPT Trần Quốc Toản.
+            Mình là học sinh lớp 12a2. Sở thích của mình là nghe nhạc và chơi game.
+            Ở trường mình học giỏi nhất là môn Tin học và môn thể thao mình giỏi
+            nhất là môn cầu lông. Ước mơ của mình trong tương lai là trở thành
+            kỹ sư khoa học máy tính. Mình sẽ cố gắng học thật giỏi để thực hiện
+            ước mơ của mình.
         </p>
     </div>
 
     <!-- HÌNH ẢNH VÀ BÀI HÁT -->
     <div class="media" id="hinhanh">
 
-        <!-- HÌNH ẢNH -->
         <div class="photos">
 
             <img src="1795953786202_5789014653514173712_5789014653514173712_54ed44825770e55edbc398874c9bd6c0.jpg">
@@ -242,40 +235,44 @@ h3 {
         </div>
 
         <!-- BÀI HÁT YÊU THÍCH -->
-<div class="music">
+        <div class="music">
 
-    <h3>Bài hát yêu thích</h3>
+            <h3>Bài hát yêu thích</h3>
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/aGCdLKXNF3w?si=5g0OUQOqSRV6UuFt" title="YouTube video player" frameborder="0" 
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; 
-        picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe
+                src="https://www.youtube.com/embed/aGCdLKXNF3w?si=HGlxMrFroly3zeCE"
+                title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
 
-</div>
-
-
+        </div>
     </div>
 
     <!-- FACEBOOK -->
     <div class="facebook" id="facebook">
-    <h3>Facebook các bạn cùng lớp:</h3>
 
-    <ul>
-        <li>
-            <a href="https://www.facebook.com/share/19yvNfHSay/"
-               target="_blank">Khánh Phong</a>
-        </li>
+        <h3>Facebook các bạn cùng lớp:</h3>
 
-        <li>
-            <a href="https://www.facebook.com/share/1A4YJCanm9/"
-               target="_blank">Thành Danh</a>
-        </li>
+        <ul>
+            <li>
+                <a href="https://www.facebook.com/share/19yvNfHSay/"
+                   target="_blank">Khánh Phong</a>
+            </li>
 
-        <li>
-            <a href="https://www.facebook.com/share/1DpUkfbdjS/"
-               target="_blank">Ngọc Lân</a>
-        </li>
-    </ul>
-</div>
+            <li>
+                <a href="https://www.facebook.com/share/1A4YJCanm9/"
+                   target="_blank">Thành Danh</a>
+            </li>
+
+            <li>
+                <a href="https://www.facebook.com/share/1DpUkfbdjS/"
+                   target="_blank">Ngọc Lân</a>
+            </li>
+        </ul>
+
+    </div>
 
 </div>
 

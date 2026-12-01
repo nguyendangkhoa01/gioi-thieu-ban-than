@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-
 <title>Giới thiệu bản thân</title>
 
 <style>
@@ -69,17 +68,9 @@ body {
     margin: 3px;
 }
 
-.btn-blue {
-    background: #168bc9;
-}
-
-.btn-red {
-    background: #ed4141;
-}
-
-.btn-yellow {
-    background: #f4c51d;
-}
+.btn-blue { background: #168bc9; }
+.btn-red { background: #ed4141; }
+.btn-yellow { background: #f4c51d; }
 
 h3 {
     margin-bottom: 10px;
@@ -134,25 +125,20 @@ h3 {
 }
 
 @media (max-width: 650px) {
-    body {
-        margin: 10px;
-    }
+    body { margin: 10px; }
 
     .header {
         flex-direction: column;
         align-items: center;
     }
 
-    .profile {
-        width: 100%;
-    }
+    .profile { width: 100%; }
 
     .media {
         flex-direction: column;
     }
 
-    .photos,
-    .music {
+    .photos, .music {
         width: 100%;
     }
 
@@ -164,7 +150,6 @@ h3 {
 </head>
 
 <body>
-
 <div class="container">
 
     <!-- THÔNG TIN CÁ NHÂN -->
@@ -172,11 +157,10 @@ h3 {
 
         <div>
             <img class="avatar"
-                 src="1795954724944_5789014653514173712_5789014653514173712_14a3ba076035e7b5c7d2c7ab6147316c.jpg">
+            src="https://nguyendangkhoa01.github.io/gioi-thieu-ban-than/1795954724944_5789014653514173712_5789014653514173712_14a3ba076035e7b5c7d2c7ab6147316c.jpg">
         </div>
 
         <div class="profile">
-
             <h3>Tóm tắt tiểu sử</h3>
 
             <ul>
@@ -186,34 +170,24 @@ h3 {
                 <li>Học tại: Trường THPT Trần Quốc Toản</li>
                 <li>Môn học yêu thích: Toán, Tin học</li>
                 <li>Sở thích: Chơi game và nghe nhạc</li>
-                <li>Ước mơ: Trở Thành Kỹ Sư Khoa Học Máy Tính</li>
+                <li>Ước mơ: Trở thành kỹ sư khoa học máy tính</li>
             </ul>
 
             <div class="buttons">
-
-                <a href="#gioithieu" class="btn-blue">
-                    Giới thiệu
-                </a>
-
-                <a href="#hinhanh" class="btn-red">
-                    Hình ảnh
-                </a>
-
-                <a href="#facebook" class="btn-yellow">
-                    Liên hệ
-                </a>
-
+                <a href="#gioithieu" class="btn-blue">Giới thiệu</a>
+                <a href="#hinhanh" class="btn-red">Hình ảnh</a>
+                <a href="#facebook" class="btn-yellow">Liên hệ</a>
             </div>
         </div>
     </div>
 
-    <!-- GIỚI THIỆU BẢN THÂN -->
+    <!-- GIỚI THIỆU -->
     <h3 id="gioithieu">Giới thiệu bản thân</h3>
 
     <div class="intro">
         <p>
             Chào mọi người, sau đây mình xin giới thiệu về bản thân mình.
-            Mình tên là Nguyễn Đăng Khoa. Mình sinh ra là lớn lên tại Đồng Tháp.
+            Mình tên là Nguyễn Đăng Khoa. Mình sinh ra và lớn lên tại Đồng Tháp.
             Hiện tại mình đang theo học tại Trường THPT Trần Quốc Toản.
             Mình là học sinh lớp 12a2. Sở thích của mình là nghe nhạc và chơi game.
             Ở trường mình học giỏi nhất là môn Tin học và môn thể thao mình giỏi
@@ -223,36 +197,37 @@ h3 {
         </p>
     </div>
 
-    <!-- HÌNH ẢNH VÀ BÀI HÁT -->
+    <!-- HÌNH ẢNH VÀ VIDEO -->
     <div class="media" id="hinhanh">
 
         <div class="photos">
+            <img src="https://nguyendangkhoa01.github.io/gioi-thieu-ban-than/1795953786202_5789014653514173712_5789014653514173712_54ed44825770e55edbc398874c9bd6c0.jpg">
 
-            <img src="1795953786202_5789014653514173712_5789014653514173712_54ed44825770e55edbc398874c9bd6c0.jpg">
-
-            <img src="1795953786396_5789014653514173712_5789014653514173712_dcdaa42adbfc16e25c2842110c6038e6.jpg">
-
+            <img src="https://nguyendangkhoa01.github.io/gioi-thieu-ban-than/1795953786396_5789014653514173712_5789014653514173712_dcdaa42adbfc16e25c2842110c6038e6.jpg">
         </div>
 
-        <!-- BÀI HÁT YÊU THÍCH -->
         <div class="music">
-
             <h3>Bài hát yêu thích</h3>
 
             <iframe
-                src="https://www.youtube.com/embed/aGCdLKXNF3w?si=HGlxMrFroly3zeCE"
+                src="https://www.youtube.com/embed/aGCdLKXNF3w"
                 title="YouTube video player"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen>
             </iframe>
 
+            <p>
+                <a href="https://www.youtube.com/watch?v=aGCdLKXNF3w"
+                   target="_blank">
+                   Xem video trên YouTube
+                </a>
+            </p>
         </div>
     </div>
 
     <!-- FACEBOOK -->
     <div class="facebook" id="facebook">
-
         <h3>Facebook các bạn cùng lớp:</h3>
 
         <ul>
@@ -271,10 +246,8 @@ h3 {
                    target="_blank">Ngọc Lân</a>
             </li>
         </ul>
-
     </div>
 
 </div>
-
 </body>
 </html>
